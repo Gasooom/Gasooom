@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="300" viewBox="0 0 1440 300" fill="none">
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1440" y2="300" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B1220"/>
+      <stop offset="1" stop-color="#101D2D"/>
+    </linearGradient>
+    <linearGradient id="trace" x1="890" y1="40" x2="1380" y2="280" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#22D3EE" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#2DD4BF" stop-opacity=".72"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" stroke="#94A3B8" stroke-opacity=".055"/>
+    </pattern>
+  </defs>
+  <rect width="1440" height="300" rx="18" fill="url(#background)"/>
+  <rect width="1440" height="300" rx="18" fill="url(#grid)"/>
+  <path d="M792 220H924V160H1036V92H1146V132H1260V62H1380" stroke="url(#trace)" stroke-width="2"/>
+  <path d="M882 270V220M1036 160V214H1162V246H1300V204H1380" stroke="url(#trace)" stroke-width="2"/>
+  <path d="M924 160H980M1146 92V48H1232M1260 62V24" stroke="url(#trace)" stroke-width="2"/>
+  <circle cx="924" cy="160" r="5" fill="#22D3EE"/>
+  <circle cx="1036" cy="160" r="5" fill="#22D3EE"/>
+  <circle cx="1036" cy="92" r="5" fill="#2DD4BF"/>
+  <circle cx="1146" cy="92" r="5" fill="#22D3EE"/>
+  <circle cx="1146" cy="132" r="5" fill="#2DD4BF"/>
+  <circle cx="1260" cy="132" r="5" fill="#22D3EE"/>
+  <circle cx="1260" cy="62" r="5" fill="#2DD4BF"/>
+  <circle cx="1380" cy="62" r="5" fill="#22D3EE"/>
+  <circle cx="1036" cy="214" r="4" fill="#2DD4BF"/>
+  <circle cx="1162" cy="246" r="4" fill="#22D3EE"/>
+  <circle cx="1300" cy="204" r="4" fill="#2DD4BF"/>
+  <circle cx="1232" cy="48" r="4" fill="#22D3EE"/>
+  <circle cx="1260" cy="24" r="4" fill="#2DD4BF"/>
+  <path d="M0 248H660" stroke="#22D3EE" stroke-opacity=".12"/>
+</svg>
